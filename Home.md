@@ -1,0 +1,16 @@
+# Latr
+Simple web application for saving your links or other tasks, so you can get back to them later. First you create an user account, after that a list for your items, and finally add the items. Lists and items support tags. 
+
+**NOTE:** *Project is currently in the middle of implementation, so the source doesn't yet support all these features.*
+
+## Hours
+Hours used for the project. 
+
+|Date|Hours|Tasks|
+|---|---|---|
+|6.3.|4h|Started project, database design and initial UML, picking Gems, getting to know Devise, CanCan and user authentication in general.|
+|13.3.|10min|Fixed UML, learning MD markdown format, updating README.md.|
+|16.3.|3h|Added Bootswatch theme, added and configured Devise, added User model and Lists, modified layouts.|
+|17.3.|3h|Continued with configuring Devise, reading and learning Devise documentation, started writing tests, researched compatibility issues between Devise and tests.|
+|18.3.|5h|Wrote tests, which appeared to be very slow, when you don't yet know if the test fails because of the test itself or a failure in the target of test. Configured Simplecov, Codeclimate, Heroku and Travis.|
+|8.4.|15min|Wrote (this) initial wiki. |
