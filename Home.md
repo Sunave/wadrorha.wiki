@@ -6,6 +6,9 @@ Simple web application for saving your links or other tasks, so you can get back
 ## UML
 ![UML](http://yuml.me/dec91e83)
 
+## Board
+Trello board of project [in here](https://trello.com/b/glLezLDV).
+
 ## Hours
 Hours used for the project. 
 
