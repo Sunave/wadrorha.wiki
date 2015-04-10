@@ -19,4 +19,6 @@ Hours used for the project.
 |16.3.|3h|Added Bootswatch theme, added and configured Devise, added User model and Lists, modified layouts.|
 |17.3.|3h|Continued with configuring Devise, reading and learning Devise documentation, started writing tests, researched compatibility issues between Devise and tests.|
 |18.3.|5h|Wrote tests, which appeared to be very slow, when you don't yet know if the test fails because of the test itself or a failure in the target of test. Configured Simplecov, Codeclimate, Heroku and Travis.|
+|19.3.|4h|Added Item, designed and implemented how views should work.|
 |8.4.|15min|Wrote (this) initial wiki. |
+|9.4.|2h|Continued designing and implemented views, made controller changes to support new views, research on how to configure DNS records for custom domain.|
