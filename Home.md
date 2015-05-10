@@ -1,7 +1,7 @@
 # Latr
 Simple web application for saving your links or other tasks, so you can get back to them later. First you create an user account, after that a list for your items, and finally add the items. Lists and items support tags. 
 
-**NOTE:** *Project is currently in the middle of implementation, so the source doesn't yet support all these features.*
+You can find the project running at [http://latrlatr.herokuapp.com/](http://latrlatr.herokuapp.com/).
 
 ## UML
 ![UML](http://yuml.me/dec91e83)
